@@ -1,0 +1,1 @@
+import{s as e}from"./rolldown-runtime-C5c2KzVm.js";import{h as t}from"./vendor-react-DpDhyQPX.js";var n=e(t(),1);function r(){return(0,n.createContext)(null)}var i=r();function a(e){return function(){let t=(0,n.useContext)(e);if(!t)throw Error(`useI18n must be used within I18nProvider`);return t}}var o=a(i);export{i as n,o as t};

@@ -1,0 +1,1 @@
+import{l as e}from"./vendor-react-DpDhyQPX.js";function t(){return e()}export{t};
