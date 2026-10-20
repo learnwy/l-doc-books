@@ -1,0 +1,1 @@
+import{a as e}from"./index-ChbdtsE7.js";var t={kind:`collections`};function n(){return e(t)}export{n as t};

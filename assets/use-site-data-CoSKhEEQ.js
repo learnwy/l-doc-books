@@ -1,1 +1,0 @@
-import{a as e}from"./index-DgM0hRZu.js";var t={kind:`site`};function n(){return e(t)}export{n as t};

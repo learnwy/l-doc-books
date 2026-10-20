@@ -1,0 +1,1 @@
+import{s as e}from"./rolldown-runtime-C5c2KzVm.js";import{h as t}from"./vendor-react-DpDhyQPX.js";import{t as n}from"./use-i18n-CdkHxqDw.js";var r=e(t(),1);function i(){let{t:e,has:t}=n();return(0,r.useCallback)((n,r)=>{let i=`group.${n}`;return t(i)?e(i):r||n},[e,t])}export{i as t};
