@@ -1,0 +1,1 @@
+import{f as e}from"./vendor-react-DpDhyQPX.js";import{t}from"./use-i18n-CdkHxqDw.js";import{x as n}from"./index-DgM0hRZu.js";var r=e(),i=()=>{let{t:e}=t();return(0,r.jsx)(n,{className:`flex-1 overflow-y-auto`,variant:`not-found`,title:e(`error.notFound`),backLabel:e(`error.goBack`),homeLabel:e(`error.backHome`)})};export{i as NotFoundPage};
