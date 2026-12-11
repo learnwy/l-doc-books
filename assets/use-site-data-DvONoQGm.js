@@ -1,0 +1,1 @@
+import{a as e}from"./index-BH42kNVq.js";var t={kind:`site`};function n(){return e(t)}export{n as t};

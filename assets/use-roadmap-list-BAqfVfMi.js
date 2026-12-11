@@ -1,1 +1,0 @@
-import{a as e}from"./index-ChbdtsE7.js";var t={kind:`roadmaps`};function n(){return e(t)}export{n as t};
